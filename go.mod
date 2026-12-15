@@ -1,12 +1,10 @@
 module github.com/nox-hq/nox-plugin-freshness
 
-go 1.27.4
-
-toolchain go1.27.5
+go 1.27.5
 
 require (
-	github.com/nox-hq/nox v1.70.0
-	golang.org/x/mod v0.43.0
+	github.com/nox-hq/nox v1.71.0
+	golang.org/x/mod v0.44.0
 )
 
 require (
