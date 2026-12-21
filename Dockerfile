@@ -4,7 +4,7 @@
 # A nox:ignore directive must sit on the line IMMEDIATELY above the finding it
 # waives — prose may precede the directive, but not separate it from its target.
 # nox:ignore IAC-121 -- HEALTHCHECK needs a binary to poll; the runtime stage is scratch, holding one static plugin and no shell.
-FROM golang:1.27.5-alpine@sha256:116c17d8c68fa18fe4d06e6701246279c4640780f2b45d91282fa33b3bc8e3b1 AS build
+FROM golang:1.27.5-alpine@sha256:8a75a689dd0c842764e6df05ff6d8a06fd2c2824f3668352f747bef28e6b39fa AS build
 WORKDIR /src
 # nox:ignore IAC-123 -- build stage; the layer is discarded, and chowning the sources away from root would break the compile that follows.
 COPY go.mod go.sum ./

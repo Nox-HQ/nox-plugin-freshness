@@ -3,7 +3,7 @@ module github.com/nox-hq/nox-plugin-freshness
 go 1.27.5
 
 require (
-	github.com/nox-hq/nox v1.71.0
+	github.com/nox-hq/nox v1.72.1
 	golang.org/x/mod v0.44.0
 )
 
